@@ -50,6 +50,8 @@
 %重新定义宋体命令，使用simsun.ttc以支持生僻字
 \setCJKfamilyfont{zhsong}{simsun.ttc}
 \renewcommand{\songti}{\CJKfamily{zhsong}} 
+% 摘要和成果页标题采用与 Word 模板接近的加粗程度。
+\setCJKfamilyfont{szuSpecialTitle}[AutoFakeBold=1]{SimHei}
 %设置页眉的横线
 \renewcommand{\headrule}{%
     \hrule width\headwidth height1.5pt % 粗直线
@@ -113,7 +115,7 @@
 	\addcontentsline{toc}{\newContects}{\songti\textbf{摘~要}} % 在目录中显示摘要
 
 	\heiti\zihao{3}{\textbf{~\\}}
-	{\centering\linespread{1.0}\heiti\zihao{3}{\textbf{摘~~要}}\par
+	{\centering\linespread{1.0}\CJKfamily{szuSpecialTitle}\zihao{3}{\textbf{摘~~要}}\par
 	}
 	\vspace{18pt}
 
@@ -212,7 +214,7 @@
 	\addcontentsline{toc}{\newContects}{\textcolor{black}{\textbf{#1}}} % 在目录中显示附\zihao{-4}
 	
 	\heiti\zihao{3}{\textbf{~\\}}
-	{\centering\linespread{1.0}\heiti\bfseries\zihao{3}{#1}\par
+	{\centering\linespread{1.0}\CJKfamily{szuSpecialTitle}\bfseries\zihao{3}{#1}\par
 	}
 	\vspace{18pt}
 	
